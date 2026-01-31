@@ -1,0 +1,12 @@
+{
+  "name": "voice-agent",
+  "version": "1.0.0",
+  "description": "Twilio Voice Agent for HenryAI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "twilio": "^5.2.0"
+  }
+}
